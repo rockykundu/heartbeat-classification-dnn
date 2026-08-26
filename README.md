@@ -26,7 +26,7 @@ The project uses a heartbeat/ECG dataset containing heartbeat-related features a
 The dataset is used for training and testing the Deep Neural Network model.
 
 **Dataset Source:**
-Add your actual Kaggle/dataset URL here.
+https://www.kaggle.com/datasets/shayanfazeli/heartbeat
 
 > Note: The dataset itself is not included in this repository because of its size/licensing considerations.
 
@@ -119,7 +119,7 @@ heartbeat-classification-dnn/
 Open the notebook in Google Colab and run the cells sequentially.
 
 **Google Colab Notebook:**
-[](https://www.kaggle.com/datasets/shayanfazeli/heartbeat)
+
 
 ### Option 2: Local Environment
 
